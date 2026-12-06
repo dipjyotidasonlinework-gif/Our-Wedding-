@@ -107,7 +107,7 @@ body.opened .names>:nth-child(2){animation-delay:.8s}
 body.opened .names>:nth-child(3){animation-delay:1.2s}
 body.opened .names>:nth-child(4){animation-delay:1.7s}
 @keyframes floatIn{0%{opacity:0;transform:translateY(34px) scale(.96);filter:blur(6px)}100%{opacity:1;transform:none;filter:none}}
-.arch-wrap{margin:36px auto 0;width:min(84vw,330px);opacity:0}
+.arch-wrap{margin:20px auto 0;width:min(78vw,290px);opacity:0}
 body.opened .arch-wrap{animation:fadeUp 1.6s ease 2.6s forwards}
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .arch{padding:6px;border-radius:10px;background:var(--goldgrad);box-shadow:0 14px 34px rgba(160,120,30,.3)}
@@ -271,10 +271,15 @@ footer .love{font-family:var(--script);font-size:2.6rem;line-height:1.2}
     </div>
     <div class="arch-wrap">
       <div class="arch" id="coupleArch">
-        <img src="img/main.jpg" alt="Dip and Niki together" width="640" height="782">
+        <Img src="Img/Dip and Niki together.jpg" alt="Dip and Niki together" width="640" height="782">
       </div>
     </div>
-    <div class="scroll-cue" aria-hidden="true">⌄</div>
+    <div class="scroll-cue">
+  <span>↓ SCROLL DOWN FOR MORE ↓</span>
+    </div>
+  
+  <span class="scroll-arrow" aria-hidden="true">⌄</span>
+</div>
   </section>
 
   <!-- 3 date -->
@@ -306,14 +311,14 @@ footer .love{font-family:var(--script);font-size:2.6rem;line-height:1.2}
     <div class="rv"><p class="eyebrow">Our moments</p><h2>Secret to reveal</h2>
     <p style="color:var(--muted)">Scratch each gold card to see our photos.</p></div>
     <div class="photo-grid">
-      <div class="pcard rv"><div class="pin"><img src="img/g1.jpg" alt="Dip and Niki in white" style="object-position:50% 30%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 1"></canvas></div></div>
-      <div class="pcard rv"><div class="pin"><img src="img/g2.jpg" alt="Dip and Niki at sunset by the river" style="object-position:72% 50%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 2"></canvas></div></div>
-      <div class="pcard rv"><div class="pin"><img src="img/g3.jpg" alt="Pencil sketch of Dip and Niki" style="object-position:50% 38%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 3"></canvas></div></div>
-      <div class="pcard rv"><div class="pin"><img src="img/g4.jpg" alt="Dip and Niki relaxing together in the park" style="object-position:50% 50%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 4"></canvas></div></div>
-          <div class="pcard rv"><div class="pin"><img src="img/g5.jpg" alt="A handwritten note for Nikita held up against green hills" style="object-position:39% 50%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 5"></canvas></div></div>
-      <div class="pcard rv"><div class="pin"><img src="img/g6.jpg" alt="Dip and Niki in a mirror selfie" style="object-position:50% 42%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 6"></canvas></div></div>
-      <div class="pcard rv"><div class="pin"><img src="img/g7.jpg" alt="Two hands holding a water hyacinth flower by a lake" style="object-position:50% 58%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 7"></canvas></div></div>
-      <div class="pcard rv"><div class="pin"><img src="img/g8.jpg" alt="A finger heart with the words Seeking Gold, I found Diamond instead" style="object-position:50% 8%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 8"></canvas></div></div>
+      <div class="pcard rv"><div class="pin"><Img src="Img/g1.jpg" alt="g1.jpg" style="object-position:50% 30%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 1"></canvas></div></div>
+      <div class="pcard rv"><div class="pin"><Img src="Img/g2.jpg" alt="g2.jpg" style="object-position:72% 50%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 2"></canvas></div></div>
+      <div class="pcard rv"><div class="pin"><Img src="Img/g3.jpg" alt="g3.jpg" style="object-position:50% 38%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 3"></canvas></div></div>
+      <div class="pcard rv"><div class="pin"><Img src="Img/g4.jpg" alt="g4.jpg" style="object-position:50% 50%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 4"></canvas></div></div>
+          <div class="pcard rv"><div class="pin"><Img src="Img/g5.jpg" alt="g5.jpg" style="object-position:39% 50%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 5"></canvas></div></div>
+      <div class="pcard rv"><div class="pin"><Img src="Img/g6.jpg" alt="g6.jpg" style="object-position:50% 42%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 6"></canvas></div></div>
+      <div class="pcard rv"><div class="pin"><Img src="Img/g7.jpg" alt="g7.jpg" style="object-position:50% 58%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 7"></canvas></div></div>
+      <div class="pcard rv"><div class="pin"><Img src="Img/g8.jpg" alt="g8.jpg" style="object-position:50% 8%" loading="lazy" decoding="async"><canvas class="scr" aria-label="Scratch card 8"></canvas></div></div>
     </div>
     <div style="margin-top:22px"><button class="btn ghost" id="tapReveal" type="button">Tap to reveal all</button></div>
   </section>
